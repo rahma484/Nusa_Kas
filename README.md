@@ -46,18 +46,6 @@ flutter test                         # unit test + widget test
 flutter test integration_test        # integration test (emulator / HP tersambung)
 ```
 
-## Screenshot
+## Dokumentasi
 
-| Home (kosong) | Home (ada transaksi) |
-|---|---|
-| ![Home kosong](docs/screenshots/home_kosong.png) | ![Home](docs/screenshots/home.png) |
-
-| Tambah Transaksi | Bukti Transaksi |
-|---|---|
-| ![Tambah](docs/screenshots/tambah.png) | ![Bukti](docs/screenshots/bukti.png) |
-
-### Hasil test
-
-![flutter test](docs/screenshots/flutter_test.png)
-
-![integration test](docs/screenshots/integration_test.png)
+https://drive.google.com/file/d/1A3l01RjklxsdRg5V2l-5e1CYCFP5I6zC/view?usp=sharing
